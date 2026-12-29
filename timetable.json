@@ -1,6 +1,6 @@
 {
-    "last_updated_date": "2026-12-28",
-    "last_updated_time": "04:03:03 UTC",
+    "last_updated_date": "2026-12-29",
+    "last_updated_time": "05:26:47 UTC",
     "data": [
         {
             "id": 1,
@@ -19186,576 +19186,6 @@
             "id": 1919,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Geography",
-            "code": "0976/12",
-            "date": "Thursday 29 April 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 1920,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Geography",
-            "code": "0976/22",
-            "date": "Thursday 13 May 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 1921,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Geography",
-            "code": "0976/42",
-            "date": "Tuesday 18 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1922,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "German (Listening - Multiple Choice)",
-            "code": "7159/12",
-            "date": "Tuesday 04 May 2027",
-            "duration": "50m",
-            "session": "AM"
-        },
-        {
-            "id": 1923,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "German",
-            "code": "7159/22",
-            "date": "Monday 10 May 2027",
-            "duration": "1h",
-            "session": "AM"
-        },
-        {
-            "id": 1924,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "German",
-            "code": "7159/42",
-            "date": "Tuesday 04 May 2027",
-            "duration": "1h",
-            "session": "AM"
-        },
-        {
-            "id": 1925,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "History",
-            "code": "0977/12",
-            "date": "Friday 07 May 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1926,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "History",
-            "code": "0977/22",
-            "date": "Monday 10 May 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 1927,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "History",
-            "code": "0977/42",
-            "date": "Thursday 20 May 2027",
-            "duration": "1h",
-            "session": "AM"
-        },
-        {
-            "id": 1928,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Information & Communication Technology",
-            "code": "0983/12",
-            "date": "Thursday 06 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1929,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Literature in English",
-            "code": "0992/12",
-            "date": "Wednesday 12 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1930,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Literature in English",
-            "code": "0992/22",
-            "date": "Wednesday 19 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1931,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Literature in English",
-            "code": "0992/32",
-            "date": "Wednesday 19 May 2027",
-            "duration": "45m",
-            "session": "AM"
-        },
-        {
-            "id": 1932,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Literature in English",
-            "code": "0992/42",
-            "date": "Wednesday 19 May 2027",
-            "duration": "1h 15m",
-            "session": "AM"
-        },
-        {
-            "id": 1933,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Mathematics (Core)",
-            "code": "0980/12",
-            "date": "Wednesday 28 April 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1934,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Mathematics (Extended)",
-            "code": "0980/22",
-            "date": "Wednesday 28 April 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1935,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Mathematics (Core)",
-            "code": "0980/32",
-            "date": "Wednesday 05 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1936,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Mathematics (Extended)",
-            "code": "0980/42",
-            "date": "Wednesday 05 May 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1937,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Music (Listening)",
-            "code": "0978/12",
-            "date": "Friday 21 May 2027",
-            "duration": "1h 15m",
-            "session": "AM"
-        },
-        {
-            "id": 1938,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physical Education",
-            "code": "0995/12",
-            "date": "Thursday 20 May 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 1939,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Multiple Choice - Core)",
-            "code": "0972/11",
-            "date": "Wednesday 09 June 2027",
-            "duration": "45m",
-            "session": "PM"
-        },
-        {
-            "id": 1940,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Multiple Choice - Extended)",
-            "code": "0972/21",
-            "date": "Wednesday 09 June 2027",
-            "duration": "45m",
-            "session": "PM"
-        },
-        {
-            "id": 1941,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Core)",
-            "code": "0972/31",
-            "date": "Friday 07 May 2027",
-            "duration": "1h 15m",
-            "session": "PM"
-        },
-        {
-            "id": 1942,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Extended)",
-            "code": "0972/41",
-            "date": "Friday 07 May 2027",
-            "duration": "1h 15m",
-            "session": "PM"
-        },
-        {
-            "id": 1943,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Practical)",
-            "code": "0972/51",
-            "date": "Tuesday 25 May 2027",
-            "duration": "1h 15m",
-            "session": "PM"
-        },
-        {
-            "id": 1944,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Alternative to Practical)",
-            "code": "0972/61",
-            "date": "Tuesday 25 May 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1945,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Accounting (Multiple Choice)",
-            "code": "7707/11",
-            "date": "Thursday 03 June 2027",
-            "duration": "1h 30m",
-            "session": "PM"
-        },
-        {
-            "id": 1946,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Accounting",
-            "code": "7707/21",
-            "date": "Friday 14 May 2027",
-            "duration": "1h 45m",
-            "session": "PM"
-        },
-        {
-            "id": 1947,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Additional Mathematics",
-            "code": "4037/11",
-            "date": "Tuesday 18 May 2027",
-            "duration": "2h",
-            "session": "PM"
-        },
-        {
-            "id": 1948,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Additional Mathematics",
-            "code": "4037/21",
-            "date": "Thursday 27 May 2027",
-            "duration": "2h",
-            "session": "PM"
-        },
-        {
-            "id": 1949,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Bangladesh Studies",
-            "code": "7094/01",
-            "date": "Monday 24 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1950,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Bangladesh Studies",
-            "code": "7094/02",
-            "date": "Monday 31 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1951,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Bengali",
-            "code": "3204/01",
-            "date": "Monday 26 April 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1952,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Bengali",
-            "code": "3204/02",
-            "date": "Friday 30 April 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1953,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biblical Studies",
-            "code": "2035/12",
-            "date": "Wednesday 26 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1954,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biblical Studies",
-            "code": "2035/22",
-            "date": "Wednesday 02 June 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1955,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biology (Multiple Choice)",
-            "code": "5090/11",
-            "date": "Tuesday 08 June 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1956,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biology",
-            "code": "5090/21",
-            "date": "Tuesday 04 May 2027",
-            "duration": "1h 45m",
-            "session": "PM"
-        },
-        {
-            "id": 1957,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biology (Practical)",
-            "code": "5090/31",
-            "date": "Tuesday 11 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1958,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Biology (Alternative to Practical)",
-            "code": "5090/41",
-            "date": "Tuesday 11 May 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1959,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Business",
-            "code": "7081/11",
-            "date": "Wednesday 12 May 2027",
-            "duration": "1h 30m",
-            "session": "PM"
-        },
-        {
-            "id": 1960,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Business",
-            "code": "7081/21",
-            "date": "Friday 21 May 2027",
-            "duration": "1h 30m",
-            "session": "PM"
-        },
-        {
-            "id": 1961,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Chemistry (Multiple Choice)",
-            "code": "5070/11",
-            "date": "Thursday 10 June 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1962,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Chemistry",
-            "code": "5070/21",
-            "date": "Tuesday 27 April 2027",
-            "duration": "1h 45m",
-            "session": "PM"
-        },
-        {
-            "id": 1963,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Chemistry (Practical)",
-            "code": "5070/31",
-            "date": "Thursday 13 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1964,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Chemistry (Alternative to Practical)",
-            "code": "5070/41",
-            "date": "Thursday 13 May 2027",
-            "duration": "1h",
-            "session": "AM"
-        },
-        {
-            "id": 1965,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Commerce (Multiple Choice)",
-            "code": "7100/12",
-            "date": "Friday 04 June 2027",
-            "duration": "1h",
-            "session": "AM"
-        },
-        {
-            "id": 1966,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Commerce",
-            "code": "7100/22",
-            "date": "Tuesday 01 June 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1967,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Computer Science",
-            "code": "2210/11",
-            "date": "Monday 10 May 2027",
-            "duration": "1h 45m",
-            "session": "PM"
-        },
-        {
-            "id": 1968,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Computer Science",
-            "code": "2210/21",
-            "date": "Wednesday 19 May 2027",
-            "duration": "1h 45m",
-            "session": "PM"
-        },
-        {
-            "id": 1969,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Economics (Multiple Choice)",
-            "code": "2281/11",
-            "date": "Friday 11 June 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1970,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Economics",
-            "code": "2281/21",
-            "date": "Wednesday 26 May 2027",
-            "duration": "2h",
-            "session": "PM"
-        },
-        {
-            "id": 1971,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "English Language",
-            "code": "1123/11",
-            "date": "Thursday 06 May 2027",
-            "duration": "2h",
-            "session": "PM"
-        },
-        {
-            "id": 1972,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "English Language",
-            "code": "1123/21",
-            "date": "Thursday 29 April 2027",
-            "duration": "2h",
-            "session": "PM"
-        },
-        {
-            "id": 1973,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "First Language Urdu",
-            "code": "3247/01",
-            "date": "Tuesday 27 April 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1974,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "First Language Urdu",
-            "code": "3247/02",
-            "date": "Tuesday 04 May 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1975,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Food & Nutrition",
-            "code": "6065/12",
-            "date": "Tuesday 08 June 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 1976,
-            "zone": "Zone 3",
-            "season": "June 2027",
             "syllabus_name": "French (Listening - Multiple Choice)",
             "code": "7156/11",
             "date": "Monday 07 June 2027",
@@ -19763,7 +19193,7 @@
             "session": "PM"
         },
         {
-            "id": 1977,
+            "id": 1920,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "French",
@@ -19773,7 +19203,7 @@
             "session": "PM"
         },
         {
-            "id": 1978,
+            "id": 1921,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "French",
@@ -19783,47 +19213,107 @@
             "session": "PM"
         },
         {
-            "id": 1979,
+            "id": 1922,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Geography",
+            "code": "0976/12",
+            "date": "Thursday 29 April 2027",
+            "duration": "1h 45m",
+            "session": "AM"
+        },
+        {
+            "id": 1923,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Geography",
+            "code": "0976/22",
+            "date": "Thursday 13 May 2027",
+            "duration": "1h 45m",
+            "session": "AM"
+        },
+        {
+            "id": 1924,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Geography",
+            "code": "0976/42",
+            "date": "Tuesday 18 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1925,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "German (Listening - Multiple Choice)",
+            "code": "7159/12",
+            "date": "Tuesday 04 May 2027",
+            "duration": "50m",
+            "session": "AM"
+        },
+        {
+            "id": 1926,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "German",
+            "code": "7159/22",
+            "date": "Monday 10 May 2027",
+            "duration": "1h",
+            "session": "AM"
+        },
+        {
+            "id": 1927,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "German",
+            "code": "7159/42",
+            "date": "Tuesday 04 May 2027",
+            "duration": "1h",
+            "session": "AM"
+        },
+        {
+            "id": 1928,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "History",
-            "code": "2147/12",
+            "code": "0977/12",
             "date": "Friday 07 May 2027",
             "duration": "2h",
             "session": "AM"
         },
         {
-            "id": 1980,
+            "id": 1929,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "History",
-            "code": "2147/22",
+            "code": "0977/22",
             "date": "Monday 10 May 2027",
             "duration": "1h 45m",
             "session": "AM"
         },
         {
-            "id": 1981,
+            "id": 1930,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Islamiyat",
-            "code": "2058/11",
-            "date": "Monday 26 April 2027",
-            "duration": "1h 30m",
-            "session": "PM"
+            "syllabus_name": "History",
+            "code": "0977/42",
+            "date": "Thursday 20 May 2027",
+            "duration": "1h",
+            "session": "AM"
         },
         {
-            "id": 1982,
+            "id": 1931,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Islamiyat",
-            "code": "2058/21",
-            "date": "Wednesday 05 May 2027",
+            "syllabus_name": "Information & Communication Technology",
+            "code": "0983/12",
+            "date": "Thursday 06 May 2027",
             "duration": "1h 30m",
-            "session": "PM"
+            "session": "AM"
         },
         {
-            "id": 1983,
+            "id": 1932,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Italian (Listening - Multiple Choice)",
@@ -19833,7 +19323,7 @@
             "session": "AM"
         },
         {
-            "id": 1984,
+            "id": 1933,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Italian",
@@ -19843,7 +19333,7 @@
             "session": "AM"
         },
         {
-            "id": 1985,
+            "id": 1934,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Italian",
@@ -19853,167 +19343,167 @@
             "session": "AM"
         },
         {
-            "id": 1986,
+            "id": 1935,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Literature in English",
-            "code": "2010/12",
+            "code": "0992/12",
             "date": "Wednesday 12 May 2027",
             "duration": "1h 30m",
             "session": "AM"
         },
         {
-            "id": 1987,
+            "id": 1936,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Literature in English",
-            "code": "2010/22",
+            "code": "0992/22",
             "date": "Wednesday 19 May 2027",
             "duration": "1h 30m",
             "session": "AM"
         },
         {
-            "id": 1988,
+            "id": 1937,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Mathematics Syllabus D",
-            "code": "4024/12",
+            "syllabus_name": "Literature in English",
+            "code": "0992/32",
+            "date": "Wednesday 19 May 2027",
+            "duration": "45m",
+            "session": "AM"
+        },
+        {
+            "id": 1938,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Literature in English",
+            "code": "0992/42",
+            "date": "Wednesday 19 May 2027",
+            "duration": "1h 15m",
+            "session": "AM"
+        },
+        {
+            "id": 1939,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Mathematics (Core)",
+            "code": "0980/12",
+            "date": "Wednesday 28 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1940,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Mathematics (Extended)",
+            "code": "0980/22",
             "date": "Wednesday 28 April 2027",
             "duration": "2h",
             "session": "AM"
         },
         {
-            "id": 1989,
+            "id": 1941,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Mathematics Syllabus D",
-            "code": "4024/22",
+            "syllabus_name": "Mathematics (Core)",
+            "code": "0980/32",
+            "date": "Wednesday 05 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1942,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Mathematics (Extended)",
+            "code": "0980/42",
             "date": "Wednesday 05 May 2027",
             "duration": "2h",
             "session": "AM"
         },
         {
-            "id": 1990,
+            "id": 1943,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Pakistan Studies",
-            "code": "2059/01",
-            "date": "Friday 30 April 2027",
-            "duration": "1h 30m",
+            "syllabus_name": "Music (Listening)",
+            "code": "0978/12",
+            "date": "Friday 21 May 2027",
+            "duration": "1h 15m",
             "session": "AM"
         },
         {
-            "id": 1991,
+            "id": 1944,
             "zone": "Zone 3",
             "season": "June 2027",
-            "syllabus_name": "Pakistan Studies",
-            "code": "2059/02",
-            "date": "Monday 03 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1992,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics (Multiple Choice)",
-            "code": "5054/11",
-            "date": "Wednesday 09 June 2027",
-            "duration": "1h",
-            "session": "PM"
-        },
-        {
-            "id": 1993,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Physics",
-            "code": "5054/21",
-            "date": "Monday 03 May 2027",
+            "syllabus_name": "Physical Education",
+            "code": "0995/12",
+            "date": "Thursday 20 May 2027",
             "duration": "1h 45m",
+            "session": "AM"
+        },
+        {
+            "id": 1945,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Multiple Choice - Core)",
+            "code": "0972/11",
+            "date": "Wednesday 09 June 2027",
+            "duration": "45m",
             "session": "PM"
         },
         {
-            "id": 1994,
+            "id": 1946,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Multiple Choice - Extended)",
+            "code": "0972/21",
+            "date": "Wednesday 09 June 2027",
+            "duration": "45m",
+            "session": "PM"
+        },
+        {
+            "id": 1947,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Core)",
+            "code": "0972/31",
+            "date": "Friday 07 May 2027",
+            "duration": "1h 15m",
+            "session": "PM"
+        },
+        {
+            "id": 1948,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Extended)",
+            "code": "0972/41",
+            "date": "Friday 07 May 2027",
+            "duration": "1h 15m",
+            "session": "PM"
+        },
+        {
+            "id": 1949,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Physics (Practical)",
-            "code": "5054/31",
+            "code": "0972/51",
             "date": "Tuesday 25 May 2027",
-            "duration": "1h 30m",
+            "duration": "1h 15m",
             "session": "PM"
         },
         {
-            "id": 1995,
+            "id": 1950,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Physics (Alternative to Practical)",
-            "code": "5054/41",
+            "code": "0972/61",
             "date": "Tuesday 25 May 2027",
             "duration": "1h",
             "session": "PM"
         },
         {
-            "id": 1996,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Second Language Urdu",
-            "code": "3248/01",
-            "date": "Tuesday 27 April 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 1997,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Second Language Urdu",
-            "code": "3248/02",
-            "date": "Tuesday 04 May 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1998,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Sinhala",
-            "code": "3205/01",
-            "date": "Monday 26 April 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 1999,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Sinhala",
-            "code": "3205/02",
-            "date": "Friday 30 April 2027",
-            "duration": "1h 30m",
-            "session": "AM"
-        },
-        {
-            "id": 2000,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Sociology",
-            "code": "2251/12",
-            "date": "Tuesday 11 May 2027",
-            "duration": "2h",
-            "session": "AM"
-        },
-        {
-            "id": 2001,
-            "zone": "Zone 3",
-            "season": "June 2027",
-            "syllabus_name": "Sociology",
-            "code": "2251/22",
-            "date": "Thursday 27 May 2027",
-            "duration": "1h 45m",
-            "session": "AM"
-        },
-        {
-            "id": 2002,
+            "id": 1951,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Spanish (Listening - Multiple Choice)",
@@ -20023,7 +19513,7 @@
             "session": "AM"
         },
         {
-            "id": 2003,
+            "id": 1952,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Spanish",
@@ -20033,13 +19523,523 @@
             "session": "AM"
         },
         {
-            "id": 2004,
+            "id": 1953,
             "zone": "Zone 3",
             "season": "June 2027",
             "syllabus_name": "Spanish",
             "code": "7160/42",
             "date": "Wednesday 26 May 2027",
             "duration": "1h",
+            "session": "AM"
+        },
+        {
+            "id": 1954,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Accounting (Multiple Choice)",
+            "code": "7707/11",
+            "date": "Thursday 03 June 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1955,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Accounting",
+            "code": "7707/21",
+            "date": "Friday 14 May 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1956,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Additional Mathematics",
+            "code": "4037/11",
+            "date": "Tuesday 18 May 2027",
+            "duration": "2h",
+            "session": "PM"
+        },
+        {
+            "id": 1957,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Additional Mathematics",
+            "code": "4037/21",
+            "date": "Thursday 27 May 2027",
+            "duration": "2h",
+            "session": "PM"
+        },
+        {
+            "id": 1958,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Bangladesh Studies",
+            "code": "7094/01",
+            "date": "Monday 24 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1959,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Bangladesh Studies",
+            "code": "7094/02",
+            "date": "Monday 31 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1960,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Bengali",
+            "code": "3204/01",
+            "date": "Monday 26 April 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1961,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Bengali",
+            "code": "3204/02",
+            "date": "Friday 30 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1962,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biblical Studies",
+            "code": "2035/12",
+            "date": "Wednesday 26 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1963,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biblical Studies",
+            "code": "2035/22",
+            "date": "Wednesday 02 June 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1964,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biology (Multiple Choice)",
+            "code": "5090/11",
+            "date": "Tuesday 08 June 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1965,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biology",
+            "code": "5090/21",
+            "date": "Tuesday 04 May 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1966,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biology (Practical)",
+            "code": "5090/31",
+            "date": "Tuesday 11 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1967,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Biology (Alternative to Practical)",
+            "code": "5090/41",
+            "date": "Tuesday 11 May 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1968,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Business",
+            "code": "7081/11",
+            "date": "Wednesday 12 May 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1969,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Business",
+            "code": "7081/21",
+            "date": "Friday 21 May 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1970,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Chemistry (Multiple Choice)",
+            "code": "5070/11",
+            "date": "Thursday 10 June 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1971,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Chemistry",
+            "code": "5070/21",
+            "date": "Tuesday 27 April 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1972,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Chemistry (Practical)",
+            "code": "5070/31",
+            "date": "Thursday 13 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1973,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Chemistry (Alternative to Practical)",
+            "code": "5070/41",
+            "date": "Thursday 13 May 2027",
+            "duration": "1h",
+            "session": "AM"
+        },
+        {
+            "id": 1974,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Commerce (Multiple Choice)",
+            "code": "7100/12",
+            "date": "Friday 04 June 2027",
+            "duration": "1h",
+            "session": "AM"
+        },
+        {
+            "id": 1975,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Commerce",
+            "code": "7100/22",
+            "date": "Tuesday 01 June 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1976,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Computer Science",
+            "code": "2210/11",
+            "date": "Monday 10 May 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1977,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Computer Science",
+            "code": "2210/21",
+            "date": "Wednesday 19 May 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1978,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Economics (Multiple Choice)",
+            "code": "2281/11",
+            "date": "Friday 11 June 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1979,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Economics",
+            "code": "2281/21",
+            "date": "Wednesday 26 May 2027",
+            "duration": "2h",
+            "session": "PM"
+        },
+        {
+            "id": 1980,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "English Language",
+            "code": "1123/11",
+            "date": "Thursday 06 May 2027",
+            "duration": "2h",
+            "session": "PM"
+        },
+        {
+            "id": 1981,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "English Language",
+            "code": "1123/21",
+            "date": "Thursday 29 April 2027",
+            "duration": "2h",
+            "session": "PM"
+        },
+        {
+            "id": 1982,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "First Language Urdu",
+            "code": "3247/01",
+            "date": "Tuesday 27 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1983,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "First Language Urdu",
+            "code": "3247/02",
+            "date": "Tuesday 04 May 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1984,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Food & Nutrition",
+            "code": "6065/12",
+            "date": "Tuesday 08 June 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1985,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "History",
+            "code": "2147/12",
+            "date": "Friday 07 May 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1986,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "History",
+            "code": "2147/22",
+            "date": "Monday 10 May 2027",
+            "duration": "1h 45m",
+            "session": "AM"
+        },
+        {
+            "id": 1987,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Islamiyat",
+            "code": "2058/11",
+            "date": "Monday 26 April 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1988,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Islamiyat",
+            "code": "2058/21",
+            "date": "Wednesday 05 May 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1989,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Literature in English",
+            "code": "2010/12",
+            "date": "Wednesday 12 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1990,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Literature in English",
+            "code": "2010/22",
+            "date": "Wednesday 19 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1991,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Mathematics Syllabus D",
+            "code": "4024/12",
+            "date": "Wednesday 28 April 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1992,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Mathematics Syllabus D",
+            "code": "4024/22",
+            "date": "Wednesday 05 May 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 1993,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Pakistan Studies",
+            "code": "2059/01",
+            "date": "Friday 30 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1994,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Pakistan Studies",
+            "code": "2059/02",
+            "date": "Monday 03 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 1995,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Multiple Choice)",
+            "code": "5054/11",
+            "date": "Wednesday 09 June 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1996,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics",
+            "code": "5054/21",
+            "date": "Monday 03 May 2027",
+            "duration": "1h 45m",
+            "session": "PM"
+        },
+        {
+            "id": 1997,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Practical)",
+            "code": "5054/31",
+            "date": "Tuesday 25 May 2027",
+            "duration": "1h 30m",
+            "session": "PM"
+        },
+        {
+            "id": 1998,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Physics (Alternative to Practical)",
+            "code": "5054/41",
+            "date": "Tuesday 25 May 2027",
+            "duration": "1h",
+            "session": "PM"
+        },
+        {
+            "id": 1999,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Second Language Urdu",
+            "code": "3248/01",
+            "date": "Tuesday 27 April 2027",
+            "duration": "1h 45m",
+            "session": "AM"
+        },
+        {
+            "id": 2000,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Second Language Urdu",
+            "code": "3248/02",
+            "date": "Tuesday 04 May 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 2001,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Sinhala",
+            "code": "3205/01",
+            "date": "Monday 26 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 2002,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Sinhala",
+            "code": "3205/02",
+            "date": "Friday 30 April 2027",
+            "duration": "1h 30m",
+            "session": "AM"
+        },
+        {
+            "id": 2003,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Sociology",
+            "code": "2251/12",
+            "date": "Tuesday 11 May 2027",
+            "duration": "2h",
+            "session": "AM"
+        },
+        {
+            "id": 2004,
+            "zone": "Zone 3",
+            "season": "June 2027",
+            "syllabus_name": "Sociology",
+            "code": "2251/22",
+            "date": "Thursday 27 May 2027",
+            "duration": "1h 45m",
             "session": "AM"
         },
         {
